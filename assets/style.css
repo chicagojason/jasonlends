@@ -460,10 +460,14 @@
 .listing .lede{margin-bottom:30px}
 .news form{flex-direction:column; flex-wrap:nowrap; align-items:stretch}
 .news-fields{display:grid; gap:12px}
-.news input[type="text"],.news input[type="email"]{
+.agent-news{display:grid; gap:12px; max-width:520px; margin-top:8px}
+.honeypot{position:absolute; left:-5000px}
+.agent-news .fine{color:var(--muted); font-size:.9rem; margin:0}
+.news input[type="text"],.news input[type="email"],
+.agent-news input[type="text"],.agent-news input[type="email"]{
   width:100%; flex:none; min-height:52px; border-radius:999px; border:1.5px solid var(--line-2);
   background:var(--bg); color:var(--ink); padding:12px 22px; font-size:1rem; font-family:inherit;
   appearance:none; -webkit-appearance:none}
-.news input::placeholder{color:var(--muted)}
-.news input:focus{outline:3px solid var(--brass); outline-offset:2px; border-color:var(--brass)}
+.news input::placeholder,.agent-news input::placeholder{color:var(--muted)}
+.news input:focus,.agent-news input:focus{outline:3px solid var(--brass); outline-offset:2px; border-color:var(--brass)}
 .news-submit{width:100%; min-height:52px; font-family:inherit}
