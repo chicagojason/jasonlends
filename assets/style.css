@@ -471,3 +471,32 @@
 .news input::placeholder,.agent-news input::placeholder{color:var(--muted)}
 .news input:focus,.agent-news input:focus{outline:3px solid var(--brass); outline-offset:2px; border-color:var(--brass)}
 .news-submit{width:100%; min-height:52px; font-family:inherit}
+
+/* ---------- Referrals twisties ---------- */
+.article-wide{max-width:1080px}
+.ref-hint{color:var(--muted); font-size:.98rem}
+.ref-tools{margin:22px 0 26px}
+.ref-tools input{width:100%; max-width:520px; min-height:52px; border-radius:999px;
+  border:1.5px solid var(--line-2); background:var(--bg); color:var(--ink);
+  padding:12px 22px; font-size:1rem; font-family:inherit; appearance:none; -webkit-appearance:none}
+.ref-tools input::placeholder{color:var(--muted)}
+.ref-tools input:focus{outline:3px solid var(--brass); outline-offset:2px; border-color:var(--brass)}
+.ref-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px 28px; align-items:start}
+.ref-col{display:grid; gap:14px}
+@media (max-width:820px){.ref-grid{grid-template-columns:1fr}}
+.ref-item{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
+.ref-item summary{list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between;
+  gap:12px; padding:18px 22px; font-family:"Newsreader",Georgia,serif; font-size:1.28rem; font-weight:600; color:var(--ink)}
+.ref-item summary::-webkit-details-marker{display:none}
+.ref-item summary:hover{color:var(--brass-2)}
+.ref-chev{display:inline-block; font-size:1.5rem; line-height:1; color:var(--brass-2); transition:transform .18s ease}
+.ref-item[open] .ref-chev{transform:rotate(90deg)}
+.ref-body{padding:2px 22px 14px}
+.ref-entry{position:relative; border-top:1px solid var(--line); padding:16px 76px 14px 0}
+.ref-entry:first-child{border-top:none}
+.ref-entry p{margin:0; line-height:1.65}
+.copy-btn{position:absolute; top:16px; right:0; border:1.5px solid var(--line-2); background:var(--bg);
+  color:var(--ink); border-radius:999px; padding:6px 14px; font-size:.85rem; font-weight:600;
+  font-family:inherit; cursor:pointer}
+.copy-btn:hover{border-color:var(--brass); color:var(--brass-2)}
+.copy-btn.copied{border-color:var(--brass); color:var(--brass-2)}

@@ -41,4 +41,41 @@
   s.src = "https://assets.calendly.com/assets/external/widget.js";
   s.async = true;
   document.head.appendChild(s);
+
+  /* Copy-to-clipboard buttons (referrals page). */
+  document.querySelectorAll(".copy-btn[data-copy]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var text = btn.getAttribute("data-copy");
+      function done() {
+        btn.textContent = "Copied ✓";
+        btn.classList.add("copied");
+        setTimeout(function () { btn.textContent = "Copy"; btn.classList.remove("copied"); }, 1800);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function () { fallback(); });
+      } else { fallback(); }
+      function fallback() {
+        var ta = document.createElement("textarea");
+        ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* Referrals search: filter categories, auto-open matches. */
+  var refSearch = document.getElementById("refSearch");
+  if (refSearch) {
+    var refItems = Array.prototype.slice.call(document.querySelectorAll(".ref-item"));
+    refSearch.addEventListener("input", function () {
+      var q = refSearch.value.trim().toLowerCase();
+      refItems.forEach(function (item) {
+        var hit = !q || item.textContent.toLowerCase().indexOf(q) !== -1;
+        item.style.display = hit ? "" : "none";
+        if (q && hit) item.open = true;
+        if (!q) item.open = false;
+      });
+    });
+  }
 })();
