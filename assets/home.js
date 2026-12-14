@@ -46,23 +46,6 @@
     }
   }
 
-  /* ---------- Mobile nav ---------- */
-  var menuBtn = document.getElementById("menuBtn");
-  var navLinks = document.getElementById("navLinks");
-  menuBtn.addEventListener("click", function(){
-    var open = navLinks.classList.toggle("open");
-    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-    menuBtn.textContent = open ? "✕" : "☰";
-  });
-  navLinks.addEventListener("click", function(e){
-    if (e.target.tagName === "A") {
-      navLinks.classList.remove("open");
-      menuBtn.setAttribute("aria-expanded", "false");
-      menuBtn.textContent = "☰";
-    }
-  });
-
   /* ---------- Calculator ---------- */
   var priceRange = document.getElementById("priceRange"), priceNum = document.getElementById("priceNum");
   var downRange = document.getElementById("downRange"), downNum = document.getElementById("downNum");
