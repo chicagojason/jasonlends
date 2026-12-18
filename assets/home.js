@@ -191,10 +191,10 @@
 
   /* ---------- Blog library (72 real posts from jasonlends.com) ---------- */
   var POSTS = [
-    ["2026-12-18", "can-i-finance-my-buyers-agent-commission", "Can I Finance My Buyer's Agent Commission?"],
     ["2026-12-17", "mortgage-rate-lock-strategy-101-when-to-lock-float-or-use-a-float-down", "Mortgage Rate Lock Strategy 101: When to Lock, Float, or Use a Float-Down"],
     ["2026-12-14", "2027-loan-limits-are-here-what-the-jump-to-855400-and-new-fha-limits-means-for-illinois-homebuyers", "2027 Loan Limits Are Here: What the Jump to $855,400 (and New FHA Limits) Means for Illinois Homebuyers"],
     ["2026-12-13", "2027-chicagoland-real-estate-mortgage-market-outlook", "2027 Chicagoland Real Estate & Mortgage Market Outlook"],
+    ["2026-10-15", "can-i-finance-my-buyers-agent-commission", "Can I Finance My Buyer's Agent Commission?"],
     ["2026-05-15", "self-employed-and-house-hunting-your-2026-mortgage-roadmap", "Self-Employed and House Hunting? Your 2026 Mortgage Roadmap"],
     ["2026-02-05", "why-you-should-list-your-home-for-sale-after-the-super-bowl", "Why You Should List Your Home for Sale After the Super Bowl"],
     ["2026-01-26", "did-you-know-homeowners-are-40x-wealthier-than-renters", "Did You Know: Homeowners Are 40x Wealthier Than Renters?"],
