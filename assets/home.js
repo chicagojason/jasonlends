@@ -240,7 +240,7 @@
     ["2023-05-31", "how-do-recessions-impact-home-prices", "How Do Recessions Impact Home Prices?"],
     ["2023-05-26", "how-to-overcome-the-fear-of-becoming-a-homeowner", "How to Overcome the Fear of Becoming a Homeowner"],
     ["2023-05-07", "how-can-closing-credits-reduce-my-out-of-pocket-expenses-when-buying-a-home", "How Can Closing Credits Reduce My Out-Of-Pocket Expenses When Buying A Home?"],
-    ["2023-04-26", "how-does-medical-debt-impact-my-ability-to-get-a-mortgage", "How Does Medical Debt Impact My Ability to Get a Mortgage?"],
+    ["2023-04-26", "how-does-medical-debt-impact-my-ability-to-get-a-mortgage", "Does Medical Debt Affect Buying a House and Mortgage Approval?"],
     ["2023-03-30", "how-do-student-loans-impact-my-ability-to-get-a-mortgage", "How Do Student Loans Impact My Ability to Get A Mortgage?"],
     ["2023-03-27", "how-do-i-hack-my-rent", "How Do I Hack My Rent?"],
     ["2023-03-15", "how-will-changes-in-credit-score-calculation-affect-you", "How Will Changes in Credit Score Calculation Affect You?"],
