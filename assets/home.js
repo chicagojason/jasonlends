@@ -191,6 +191,7 @@
 
   /* ---------- Blog library (72 real posts from jasonlends.com) ---------- */
   var POSTS = [
+    ["2026-12-21", "rent-vs-buy-in-chicago-for-2027-when-waiting-costs-more-and-when-renting-actually-wins", "Rent vs. Buy in Chicago for 2027: When Waiting Costs More—and When Renting Actually Wins"],
     ["2026-12-17", "mortgage-rate-lock-strategy-101-when-to-lock-float-or-use-a-float-down", "Mortgage Rate Lock Strategy 101: When to Lock, Float, or Use a Float-Down"],
     ["2026-12-14", "2027-loan-limits-are-here-what-the-jump-to-855400-and-new-fha-limits-means-for-illinois-homebuyers", "2027 Loan Limits Are Here: What the Jump to $855,400 (and New FHA Limits) Means for Illinois Homebuyers"],
     ["2026-12-13", "2027-chicagoland-real-estate-mortgage-market-outlook", "2027 Chicagoland Real Estate & Mortgage Market Outlook"],
