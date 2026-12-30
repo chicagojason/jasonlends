@@ -14,7 +14,7 @@ Ask Muse: "add an article about X" or "update the article on Y". Muse pulls the 
 - Soft-credit-pull preapproval answer near the CTAs and in the FAQ
 - Buy / Refinance / Invest paths and loan programs
 - Quick mortgage estimator plus collapsible HousingBrief power calculator
-- 72 articles with search/topic filtering on the homepage and full article pages
+- 80 articles with search/topic filtering on the homepage and full article pages
 - Calendly booking in a pop-over modal on every Schedule/consult link
 - Newsletter form (first name + email) posting to the Mailchimp "Jason Finn Mortgage Lending" audience
 - Footer with Jason Finn Mortgage Lending + Key Mortgage logos, Facebook/Instagram/LinkedIn, contact details, NMLS/state licensing, full compliance disclaimer, and copyright
