@@ -191,6 +191,7 @@
 
   /* ---------- Blog library (72 real posts from jasonlends.com) ---------- */
   var POSTS = [
+    ["2026-12-30", "va-loans-in-illinois-dispelling-the-4-myths-that-keep-veterans-and-listing-agents-from-using-this-benefit", "VA Loans in Illinois: Dispelling the 4 Myths That Keep Veterans (and Listing Agents) From Using This Benefit"],
     ["2026-12-28", "7-rates-are-back-2-1-buydowns-vs-permanent-points-and-why-arms-arent-what-they-used-to-be", "7%+ Rates Are Back: 2-1 Buydowns vs. Permanent Points (and Why ARMs Aren't What They Used to Be)"],
     ["2026-12-24", "buying-and-selling-at-the-same-time-without-carrying-two-mortgages-longer-than-needed", "Buying and Selling at the Same Time Without Carrying Two Mortgages Longer Than Needed"],
     ["2026-12-21", "rent-vs-buy-in-chicago-for-2027-when-waiting-costs-more-and-when-renting-actually-wins", "Rent vs. Buy in Chicago for 2027: When Waiting Costs More—and When Renting Actually Wins"],
